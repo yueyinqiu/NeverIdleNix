@@ -1,3 +1,7 @@
+# This repository is no longer maintained!
+
+NeverIdle is now included in [nixpkgs](https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/by-name/ne/never-idle/package.nix).
+
 # NeverIdle-Nix
 
 Nix packaging for [NeverIdle](https://github.com/layou233/NeverIdle) — periodically waste CPU, memory and network resources to keep servers alive.
